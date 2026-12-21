@@ -67,3 +67,5 @@ main:has(>.splash){padding-top:max(12px,env(safe-area-inset-top))}
 .splash .discover{margin:0 auto}
 .splash .discover h2{text-align:center;margin:0 0 9px}
 .splash .demo-caption{margin:2px auto 0}
+
+.member-quote cite{display:block;margin-top:12px;font-size:14px;font-style:normal;font-weight:600;color:var(--accent);text-align:right}
