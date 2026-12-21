@@ -38,3 +38,22 @@
 .intro-section{max-width:650px;margin:auto}.intro-section h1{margin-bottom:18px}.promo-frame{overflow:hidden;border:2px solid var(--accent);border-radius:15px;background:#09090c;box-shadow:0 0 26px color-mix(in srgb,var(--glow) 30%,transparent)}.promo-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#09090c}.promo-join{width:100%;margin-top:18px}.promo-transcript summary{cursor:pointer;font-weight:600;color:var(--ink)}.promo-transcript p{margin:12px 0 0}
 
 .voice-panel{margin:12px 0 0;padding:12px 14px}.voice-panel label{margin:0 0 9px}.voice-panel p{font-size:12px;margin:9px 0 0}.voice-panel button{min-height:44px;font-size:13px}.voice-panel select{min-height:42px}
+
+/* Member Dashboard only: two cinematic role cards with theme-aware metallic trim. */
+.member-dashboard{max-width:650px;margin:0 auto;text-align:center}
+.member-dashboard-heading{margin:32px 0 24px}
+.member-dashboard-heading h1{font-size:clamp(27px,6.5vw,40px);letter-spacing:-.025em;color:var(--ink);text-shadow:0 2px 16px color-mix(in srgb,var(--glow) 40%,transparent)}
+.member-dashboard-heading p{margin:8px 0 0;font-size:15px}
+.member-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.member-role{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-width:0;min-height:180px;aspect-ratio:3/4;padding:0;border:2px solid var(--accent);border-radius:15px;background:linear-gradient(145deg,#c9cdd7,#313440 26%,var(--panel) 60%,var(--accent));color:white;box-shadow:0 0 0 1px #ffffff35 inset,0 7px 18px #0007,0 0 16px color-mix(in srgb,var(--glow) 28%,transparent)}
+.member-role .role-photo{position:absolute;inset:0;z-index:-2;background-image:url('member-roles.webp');background-size:200% 100%;background-repeat:no-repeat;background-position:left center;filter:var(--logo-tone)}
+.member-role.student-role .role-photo{background-position:right center}
+.member-role::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#050509db 0%,#05050940 24%,transparent 42%,#05050917 56%,#050509f2 100%);box-shadow:0 0 0 1px #fff4 inset}
+.member-role strong{width:100%;padding:14px 5px 8px;font-size:clamp(24px,6.5vw,36px);letter-spacing:.03em;text-transform:uppercase;font-weight:900;color:white;text-shadow:0 3px 4px #000,0 0 10px var(--glow)}
+.member-role .role-description{width:100%;padding:14px 8px;font-size:clamp(11px,3.3vw,15px);line-height:1.25;color:white;text-shadow:0 2px 5px #000;font-weight:650}
+.member-role:active{transform:scale(.98)}
+.member-quote{position:relative;margin:24px 0 0;padding:22px 16px 20px;border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:14px;background:linear-gradient(155deg,color-mix(in srgb,var(--panel) 85%,var(--accent)),var(--bg) 75%);box-shadow:0 4px 20px #0003}
+.member-quote>span{display:block;font:700 44px/.65 Georgia,serif;color:var(--accent);margin:0 0 10px}
+.member-quote p{margin:0;color:var(--ink);font-size:clamp(17px,4.4vw,22px);font-weight:600;line-height:1.45}
+.member-quote em{font-style:normal;color:var(--accent);font-weight:850}
+.member-logout{margin-top:24px;min-height:44px;font-size:14px;min-width:90px}
