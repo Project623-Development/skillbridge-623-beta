@@ -36,3 +36,5 @@
 .category-card>span:last-child{position:absolute;top:0;left:0;right:0;min-height:0;display:block;padding:9px 8px 18px;background:linear-gradient(180deg,#08050eee 0%,#08050e99 65%,transparent 100%);color:#fff;font-size:clamp(11px,3.05vw,15px);font-weight:800;letter-spacing:.01em;text-shadow:0 2px 5px #000;line-height:1.2}
 
 .intro-section{max-width:650px;margin:auto}.intro-section h1{margin-bottom:18px}.promo-frame{overflow:hidden;border:2px solid var(--accent);border-radius:15px;background:#09090c;box-shadow:0 0 26px color-mix(in srgb,var(--glow) 30%,transparent)}.promo-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#09090c}.promo-join{width:100%;margin-top:18px}.promo-transcript summary{cursor:pointer;font-weight:600;color:var(--ink)}.promo-transcript p{margin:12px 0 0}
+
+.voice-panel{margin:12px 0 0;padding:12px 14px}.voice-panel label{margin:0 0 9px}.voice-panel p{font-size:12px;margin:9px 0 0}.voice-panel button{min-height:44px;font-size:13px}.voice-panel select{min-height:42px}
