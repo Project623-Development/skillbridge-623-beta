@@ -9,3 +9,12 @@
 .splash .foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:650px;margin:0 auto;align-self:center}
 .splash .foot button{font-size:clamp(11px,3.15vw,14px);line-height:1.2;min-width:0;min-height:44px;padding:7px 5px;border-radius:9px;overflow-wrap:normal}
 .splash .foot .caption{grid-column:1/-1;margin:7px 0 0;font-size:11px}
+
+/* Color scheme also recolors artwork accents; neutral platinum stays metallic. */
+:root{--logo-tone:hue-rotate(0deg)}
+:root[data-palette="Platinum"]{--logo-tone:grayscale(1)}
+:root[data-palette="Ruby"]{--logo-tone:hue-rotate(65deg)}
+:root[data-palette="Emerald"]{--logo-tone:hue-rotate(-125deg)}
+:root[data-palette="Gold"]{--logo-tone:hue-rotate(119deg)}
+.splash .hero img{filter:var(--logo-tone) drop-shadow(0 12px 26px color-mix(in srgb,var(--glow) 35%,transparent))}
+.top img{filter:var(--logo-tone)}
