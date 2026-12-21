@@ -57,3 +57,13 @@
 .member-quote p{margin:0;color:var(--ink);font-size:clamp(17px,4.4vw,22px);font-weight:600;line-height:1.45}
 .member-quote em{font-style:normal;color:var(--accent);font-weight:850}
 .member-logout{margin-top:24px;min-height:44px;font-size:14px;min-width:90px}
+
+/* Approved launch screen: align the entire content group and remove the extra top spacer. */
+main:has(>.splash){padding-top:max(12px,env(safe-area-inset-top))}
+.splash{max-width:650px;min-height:0;margin:0 auto;gap:10px;align-items:center}
+.splash .hero{margin-top:0;width:100%}
+.splash .hero .caption{margin:8px 0 0}
+.splash .foot{margin:0 auto}
+.splash .discover{margin:0 auto}
+.splash .discover h2{text-align:center;margin:0 0 9px}
+.splash .demo-caption{margin:2px auto 0}
