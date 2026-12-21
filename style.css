@@ -69,3 +69,5 @@ main:has(>.splash){padding-top:max(12px,env(safe-area-inset-top))}
 .splash .demo-caption{margin:2px auto 0}
 
 .member-quote cite{display:block;margin-top:12px;font-size:14px;font-style:normal;font-weight:600;color:var(--accent);text-align:right}
+
+.virtual-format{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0}.virtual-format strong{font-size:14px}.virtual-format .tag{margin:0}
